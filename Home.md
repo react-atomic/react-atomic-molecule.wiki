@@ -14,3 +14,6 @@ console.log('<!--start-->'+tmp);
 
 3. So for finial rendering, you could split two type content (html & css style), then react will not complain client and server have different output anymore.
    * Code example: https://github.com/pmvc-plugin/view_react/blob/master/view_react.php#L38-L46 
+
+## Relate code (react-atomic-molecule style library)
+   * https://github.com/react-atomic/react-atomic-molecule/tree/master/src/lib/styles
