@@ -15,3 +15,6 @@ const Styles = {
     ],['@keyframes spin','0%','100%'])
 };
 ```
+
+## W3C
+http://www.w3schools.com/cssref/css3_pr_animation-keyframes.asp
