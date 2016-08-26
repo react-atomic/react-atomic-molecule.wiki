@@ -1,7 +1,5 @@
 ```js
-import {
-    reactStyle
-} from 'react-atomic-molecule';
+import { reactStyle } from 'react-atomic-molecule';
 
 const Styles = { 
     loading: reactStyle({
