@@ -1,4 +1,4 @@
-```
+```js
 const Styles = { 
     loading: reactStyle({
         animation: ['spin 1s infinite linear']
