@@ -1,4 +1,8 @@
 ```js
+import {
+    reactStyle
+} from 'react-atomic-molecule';
+
 const Styles = { 
     loading: reactStyle({
         animation: ['spin 1s infinite linear']
