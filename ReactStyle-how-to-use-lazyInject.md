@@ -1,3 +1,4 @@
+```js
 import { lazyInject } from 'react-atomic-molecule';
 
 const ICON_X = (props)=> {
@@ -23,3 +24,4 @@ const InjectStyles = {
         transform:['rotate(90deg)']
     }]
 };
+```
