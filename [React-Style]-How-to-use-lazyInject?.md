@@ -2,10 +2,7 @@
 import { lazyInject } from 'react-atomic-molecule';
 
 const ICON_X = (props)=> {
-    injects = lazyInject (
-        injects,
-        InjectStyles
-    );
+    injects = lazyInject( injects, InjectStyles );
     return (<SemanticUI
         styles={injects.line}
      />);
