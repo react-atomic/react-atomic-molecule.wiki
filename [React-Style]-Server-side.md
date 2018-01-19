@@ -10,6 +10,7 @@ var tmp = ReactServer.renderToString(MyApp(
 ));
 console.log('<!--start-->'+tmp);
 ```
+   
    * Code: https://github.com/pmvc-theme/hello_react/blob/master/server.js
 
 3. So for finial rendering, you could split two type content (html & css style), then react will not complain client and server have different output anymore.
