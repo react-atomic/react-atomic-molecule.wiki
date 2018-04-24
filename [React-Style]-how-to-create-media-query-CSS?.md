@@ -5,6 +5,8 @@
    }
 }
 ```
+## RWD config
+https://github.com/react-atomic/react-atomic-molecule/blob/master/src/config/styles/rwd.js
 
 ## With React Style
 ```
