@@ -10,7 +10,10 @@ https://github.com/react-atomic/react-atomic-molecule/blob/master/src/config/sty
 
 ## With React Style
 ```
-import {min, reactStyle} from 'react-atomic-molecule';
+import {min, reactStyle, SemanticUI} from 'react-atomic-molecule';
+
+const app = props =>
+<SemanticUI styles={Styles.menu} />
 
 const Styles = {
    menu: reactStyle(
