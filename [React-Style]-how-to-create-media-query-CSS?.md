@@ -11,8 +11,9 @@ https://github.com/react-atomic/react-atomic-molecule/blob/master/src/config/sty
 ## With React Style
 ```
 import {min, reactStyle, SemanticUI} from 'react-atomic-molecule';
+import React from 'react';
 
-const app = props =>
+const App = props =>
 <SemanticUI styles={Styles.menu} />
 
 const Styles = {
@@ -20,5 +21,32 @@ const Styles = {
       {float: 'right'},
       [min.md, '.home-menu ul']
    )
+};
+```
+## With laze inject
+```
+import {min, lazyInject, SemanticUI} from 'react-atomic-molecule';
+import React, {PureComponent} from 'react';
+
+class App extends PureComponent
+{
+  constructor(props)
+  {
+     super(props);
+     injects = lazyInject( injects, InjectStyles );
+  }
+
+  render()
+  {
+      return <SemanticUI styles={injects.menu} />;
+  }
+}
+
+let injects;
+const InjectStyles = {
+  menu: [
+    {float: 'right'},
+    [min.md, '.home-menu ul']
+  ]
 };
 ```
