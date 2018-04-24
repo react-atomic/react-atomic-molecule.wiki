@@ -8,9 +8,12 @@
 
 ## With React Style
 ```
-import {reactStyle} from 'react-atomic-molecule';
+import {min, reactStyle} from 'react-atomic-molecule';
 
 const Styles = {
-   menu: reactStyle()
+   menu: reactStyle(
+      {float: 'right'},
+      [min.md, '.home-menu ul']
+   )
 };
 ```
