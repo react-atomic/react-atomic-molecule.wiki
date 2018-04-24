@@ -4,8 +4,8 @@ import {reactStyle} from 'react-atomic-molecule';
 
 reactStyle({...css}, css-selector, css-id);
 
-# CSS
+## CSS
 
-# css-selector
+## CSS Selector
 
-# css-id
+## CSS ID
