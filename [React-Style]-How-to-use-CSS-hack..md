@@ -11,11 +11,36 @@
 }
 </style>
 ```
+
 * Use ReactStyle
 ```
 reactStyle(
-   {
-      transform: ['translate(-12%, -50%)']
-   }
+  {
+    transform: ['translate(-12%, -50%)']
+  },
+  '.your-selector'
+);
+```
+
+## Same CSS Key but different value, such as inline-flex
+
+* CSS Sample
+```
+<style>
+.your-selector {
+  display: inline-flex;
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+}
+</style>
+```
+
+* Use ReactStyle
+```
+reactStyle(
+  {
+    display: ['inline-flex', '-webkit-inline-box', '-ms-inline-flexbox']
+  },
+  '.your-selector'
 );
 ```
