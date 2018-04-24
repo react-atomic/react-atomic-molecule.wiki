@@ -11,6 +11,7 @@ reactStyle({...css}, css-selector, css-id);
 
 ## CSS Selector
 * Any CSS selector.
+* https://github.com/react-atomic/react-atomic-molecule/wiki/%5BReact-Style%5D-How-To-Use-Keyframes%3F
 
 ## CSS ID
 * Unique id to create css object, if empty will auto create one.
