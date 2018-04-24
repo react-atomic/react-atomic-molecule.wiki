@@ -5,3 +5,12 @@
    }
 }
 ```
+
+## With React Style
+```
+import {reactStyle} from 'react-atomic-molecule';
+
+const Styles = {
+   menu: reactStyle()
+};
+```
