@@ -1,0 +1,21 @@
+## How to prepend browser prefix.
+
+* CSS Sample
+```
+<style>
+.your-selector {
+  transform: translate(-12%, -50%);
+  -moz-transform: translate(-12%, -50%);
+  -ms-transform: translate(-12%, -50%);
+  -webkit-transform: translate(-12%, -50%);
+}
+</style>
+```
+* Use ReactStyle
+```
+reactStyle(
+   {
+      transform: ['translate(-12%, -50%)']
+   }
+);
+```
