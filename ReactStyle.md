@@ -21,3 +21,7 @@ reactStyle({...css}, css-selector, css-id);
 * Unique id to create css object, if empty will auto create one.
 
 ## How use React Style?
+### Inject
+* Inject by SemanticUI Tag
+* Custom call inject function.
+* Lazy Inject 
