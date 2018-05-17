@@ -35,7 +35,8 @@ reactStyle({...css}, css-selector, css-id);
 
 ## How to use React Style?
 ### Inject
-* [Inject by SemanticUI Tag](https://codesandbox.io/s/03j05q5kjn)
+* Inject by SemanticUI Tag
+   * https://codesandbox.io/s/03j05q5kjn
 * Custom call inject function.
 ```
 import {
