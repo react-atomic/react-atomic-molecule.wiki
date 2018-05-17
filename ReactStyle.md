@@ -35,7 +35,11 @@ reactStyle({...css}, css-selector, css-id);
 * Inject by SemanticUI Tag
 * Custom call inject function.
 ```
-
+import {
+    reactStyle,
+    injectStyle
+} from 'react-atomic-molecule';
+injectStyle();
 ```
 
 * [Lazy Inject](https://github.com/react-atomic/react-atomic-molecule/wiki/%5BReact-Style%5D-How-to-use-lazyInject%3F) 
