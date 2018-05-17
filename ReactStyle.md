@@ -1,3 +1,5 @@
+## React Style paramters
+
 https://github.com/react-atomic/react-atomic-molecule/blob/master/src/lib/styles/index.js#L23
 
 ```
@@ -6,14 +8,16 @@ import {reactStyle} from 'react-atomic-molecule';
 reactStyle({...css}, css-selector, css-id);
 ```
 
-## CSS
+### CSS
 * CSS style in javascript hashmap.
 
-## CSS Selector
+### CSS Selector
 * Any CSS selector.
 * [How To Use Keyframes?](https://github.com/react-atomic/react-atomic-molecule/wiki/%5BReact-Style%5D-How-To-Use-Keyframes%3F)
 * [How to create media query CSS?](https://github.com/react-atomic/react-atomic-molecule/wiki/%5BReact-Style%5D-how-to-create-media-query-CSS%3F)
 * [How to use CSS hack?](https://github.com/react-atomic/react-atomic-molecule/wiki/%5BReact-Style%5D-How-to-use-CSS-hack%3F)
 
-## CSS ID
+### CSS ID
 * Unique id to create css object, if empty will auto create one.
+
+## How use React Style?
