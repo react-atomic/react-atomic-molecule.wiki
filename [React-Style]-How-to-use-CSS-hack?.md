@@ -1,6 +1,6 @@
 ## How to prepend browser prefix.
 
-* CSS Sample
+* CSS Sample (Output)
 ```
 <style>
 .your-selector {
@@ -24,7 +24,7 @@ reactStyle(
 
 ## Same CSS Key but different value, such as inline-flex
 
-* CSS Sample
+* CSS Sample (Output)
 ```
 <style>
 .your-selector {
