@@ -10,7 +10,7 @@ Most of CSS use case.
 ## React Style codesandbox
 * https://codesandbox.io/s/03j05q5kjn
 
-## React Style parameters
+## React Style parameters (Basic Usage)
 
 https://github.com/react-atomic/react-atomic-molecule/blob/master/src/lib/styles/index.js#L23
 
