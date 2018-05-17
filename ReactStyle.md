@@ -33,9 +33,9 @@ reactStyle({...css}, css-selector, css-id);
 ### CSS ID
 * Unique id to create css object, if empty will auto create one.
 
-## How use React Style?
+## How to use React Style?
 ### Inject
-* Inject by SemanticUI Tag
+* [Inject by SemanticUI Tag](https://codesandbox.io/s/03j05q5kjn)
 * Custom call inject function.
 ```
 import {
