@@ -5,9 +5,10 @@ toc::[]
 ## Sample for stateless
 
 ```js
+import React from 'rect'
 import { lazyInject } from 'react-atomic-molecule';
 
-const ICON_X = (props)=> {
+const ICON_X = props => {
     injects = lazyInject( injects, InjectStyles );
     return (<SemanticUI
         styles={injects.line}
@@ -28,3 +29,5 @@ const InjectStyles = {
     }]
 };
 ```
+
+## Class sample
