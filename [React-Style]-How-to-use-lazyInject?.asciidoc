@@ -1,3 +1,5 @@
+## Sample for stateless
+
 ```js
 import { lazyInject } from 'react-atomic-molecule';
 
