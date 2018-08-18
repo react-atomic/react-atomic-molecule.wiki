@@ -6,13 +6,13 @@ toc::[]
 
 ```js
 import React from 'rect'
-import { lazyInject } from 'react-atomic-molecule';
+import { lazyInject } from 'react-atomic-molecule'
 
-const ICON_X = props => {
-    injects = lazyInject( injects, InjectStyles );
+const IconX = props => {
+    injects = lazyInject( injects, InjectStyles )
     return (<SemanticUI
         styles={injects.line}
-     />);
+     />)
 };
 export default;
 
@@ -31,3 +31,35 @@ const InjectStyles = {
 ```
 
 ## Class sample
+```js
+import React, {PureComponent} from 'react'
+import { lazyInject } from 'react-atomic-molecule'
+
+class IconX extends PureComponent
+{
+   constructor(props) 
+   {
+      super(props)
+      injects = lazyInject( injects, InjectStyles )
+   }
+   
+   render()
+   {
+      return(
+        <SemanticUI
+           styles={injects.line}
+        />
+      )
+   }
+}
+let injects;
+const InjectStyles = {
+    line: [{
+        position:'absolute',
+        left:'50%',
+        top:'50%',
+        transform: ['translate(-50%,-50%) rotate(45deg)']
+    }],
+
+};
+```
