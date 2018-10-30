@@ -8,7 +8,7 @@ toc::[]
 ```js
 import {reactStyle} from 'react-atomic-molecule';
 
-reactStyle({...css}, css-selector, css-id);
+reactStyle({...css}, css-selector[option], css-id[option]);
 ```
 
 === After
@@ -19,13 +19,13 @@ let injects;
 const InjectStyles = {
    yourKey: [
       {...css},
-      css-selector,
-      css-id
+      css-selector[option],
+      css-id[option]
    ],
    anotherKey: [
       {...css},
-      css-selector,
-      css-id
+      css-selector[option],
+      css-id[option]
    ],
 };
 ```
