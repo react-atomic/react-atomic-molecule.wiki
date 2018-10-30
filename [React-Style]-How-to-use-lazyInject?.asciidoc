@@ -2,7 +2,38 @@
 :toc-placement!:
 toc::[]
 
-## Sample for stateless
+== Syntax
+
+=== Before
+```js
+import {reactStyle} from 'react-atomic-molecule';
+
+reactStyle({...css}, css-selector, css-id);
+```
+
+=== After
+```js
+import {lazyInject} from 'react-atomic-molecule';
+
+let injects;
+const InjectStyles = {
+   yourKey: [
+      {...css},
+      css-selector,
+      css-id
+   ]
+};
+```
+
+* Call in other lazy function
+```js
+injects = lazyInject( injects, InjectStyles )
+```
+
+
+== Sample
+
+=== Sample for stateless function
 
 ```js
 import React from 'rect'
@@ -30,7 +61,7 @@ const InjectStyles = {
 };
 ```
 
-## Class sample
+=== Class sample
 ```js
 import React, {PureComponent} from 'react'
 import { lazyInject } from 'react-atomic-molecule'
