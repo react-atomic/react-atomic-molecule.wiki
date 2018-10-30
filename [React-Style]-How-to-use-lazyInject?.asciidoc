@@ -21,7 +21,12 @@ const InjectStyles = {
       {...css},
       css-selector,
       css-id
-   ]
+   ],
+   anotherKey: [
+      {...css},
+      css-selector,
+      css-id
+   ],
 };
 ```
 
