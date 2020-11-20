@@ -1,3 +1,10 @@
+:toc:
+:toc-placement!:
+toc::[]
+
+= Syntax
+
+== React Style
 ```js
 import { reactStyle } from 'react-atomic-molecule';
 
@@ -16,8 +23,10 @@ const Styles = {
 };
 ```
 
-## W3C
+== lazy keyframe
+https://codesandbox.io/s/lazyinject-keyframes-z5bb2
+
+= W3C
 http://www.w3schools.com/cssref/css3_pr_animation-keyframes.asp
 
-## lazy keyframe
-https://codesandbox.io/s/lazyinject-keyframes-z5bb2
+
