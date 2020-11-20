@@ -18,3 +18,6 @@ const Styles = {
 
 ## W3C
 http://www.w3schools.com/cssref/css3_pr_animation-keyframes.asp
+
+## lazy keyframe
+https://codesandbox.io/s/lazyinject-keyframes-z5bb2
