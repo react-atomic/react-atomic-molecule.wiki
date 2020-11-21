@@ -19,18 +19,18 @@ let injects;
 const InjectStyles = {
    yourKey: [
       {...css},
-      css-selector[option],
-      css-id[option]
+      css-selector, // [option]
+      css-id, // [option]
    ],
    anotherKey: [
       {...css},
-      css-selector[option],
-      css-id[option]
+      css-selector, // [option]
+      css-id, // [option]
    ],
 };
 ```
 
-* Call in other lazy function
+* Call with other lazy function
 ```js
 injects = lazyInject( injects, InjectStyles )
 ```
@@ -41,15 +41,19 @@ injects = lazyInject( injects, InjectStyles )
 === Sample for stateless function
 
 ```js
-import React from 'rect'
+import React, {useEffect} from 'rect'
 import { lazyInject } from 'react-atomic-molecule'
 
 const IconX = props => {
-    injects = lazyInject( injects, InjectStyles )
-    return (<SemanticUI
+    useEffect(()=>injects = lazyInject( injects, InjectStyles ), []);
+    
+    return (
+      <SemanticUI
         styles={injects.line}
-     />)
+     />
+    );
 };
+
 export default;
 
 let injects;
@@ -64,6 +68,7 @@ const InjectStyles = {
         transform:['rotate(90deg)']
     }]
 };
+
 ```
 
 === Class sample
