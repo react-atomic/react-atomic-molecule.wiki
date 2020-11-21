@@ -4,12 +4,14 @@ toc::[]
 
 == React Style feature
 Most of CSS use case.
+
 * Inline style
-* CSS selector
-* [Server side support](https://github.com/react-atomic/react-atomic-molecule/wiki/%5BReact-Style%5D-Server-side)
-* Keyframes
-* Media query
-* CSS hack
+* link:#css-selector[CSS selector]
+** Keyframes
+** Media query
+** CSS hack
+* https://github.com/react-atomic/react-atomic-molecule/wiki/%5BReact-Style%5D-Server-side[Server side support]
+
 
 == React Style codesandbox
 * https://codesandbox.io/s/03j05q5kjn
@@ -29,10 +31,10 @@ reactStyle({...css}, css-selector, css-id);
 
 === CSS Selector
 * Any CSS selector.
-* [How To Use Keyframes?](https://github.com/react-atomic/react-atomic-molecule/wiki/%5BReact-Style%5D-How-To-Use-Keyframes%3F)
-* [How to create media query CSS?](https://github.com/react-atomic/react-atomic-molecule/wiki/%5BReact-Style%5D-how-to-create-media-query-CSS%3F)
-* [How to use CSS hack?](https://github.com/react-atomic/react-atomic-molecule/wiki/%5BReact-Style%5D-How-to-use-CSS-hack%3F)
-* [How to always force use inline-style](https://github.com/react-atomic/react-atomic-molecule/wiki/%5BReact-Style%5D-force-use-styles-to-inline)
+* https://github.com/react-atomic/react-atomic-molecule/wiki/%5BReact-Style%5D-How-To-Use-Keyframes%3F[How To Use Keyframes?]
+* https://github.com/react-atomic/react-atomic-molecule/wiki/%5BReact-Style%5D-how-to-create-media-query-CSS%3F[How to create media query CSS?]
+* https://github.com/react-atomic/react-atomic-molecule/wiki/%5BReact-Style%5D-How-to-use-CSS-hack%3F[How to use CSS hack?]
+* https://github.com/react-atomic/react-atomic-molecule/wiki/%5BReact-Style%5D-force-use-styles-to-inline[How to always force use inline-style]
 
 === CSS ID
 * Unique id to create css object, if empty will auto create one.
@@ -51,4 +53,4 @@ injectStyle();
 ```
 
 === lazyInjext
-* [Lazy Inject](https://github.com/react-atomic/react-atomic-molecule/wiki/%5BReact-Style%5D-How-to-use-lazyInject%3F) 
+* https://github.com/react-atomic/react-atomic-molecule/wiki/%5BReact-Style%5D-How-to-use-lazyInject%3F[Lazy Inject]
