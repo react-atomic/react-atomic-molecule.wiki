@@ -45,7 +45,7 @@ import React, {useEffect} from 'rect'
 import { lazyInject } from 'react-atomic-molecule'
 
 const IconX = props => {
-    useEffect(()=>injects = lazyInject( injects, InjectStyles ), []);
+    useEffect(()=>{injects = lazyInject( injects, InjectStyles )}, []);
     
     return (
       <SemanticUI
