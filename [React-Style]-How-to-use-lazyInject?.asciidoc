@@ -41,12 +41,12 @@ injects = lazyInject( injects, InjectStyles )
 === Sample for stateless function
 
 ```js
-import React, {useEffect} from 'rect'
-import { lazyInject } from 'react-atomic-molecule'
+import React from 'rect'
+import { lazyInject, useLazyInject } from 'react-atomic-molecule'
 
 const IconX = props => {
-    useEffect(()=>{injects = lazyInject( injects, InjectStyles )}, []);
-    
+    injects = useLazyInject(InjectStyles, injects);
+
     return (
       <SemanticUI
         styles={injects.line}
