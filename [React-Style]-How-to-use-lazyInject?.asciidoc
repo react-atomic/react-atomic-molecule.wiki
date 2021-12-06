@@ -38,7 +38,7 @@ injects = lazyInject( injects, InjectStyles )
 
 == Sample
 
-=== Sample for stateless function
+=== Function sample
 
 ```js
 import React from 'rect'
