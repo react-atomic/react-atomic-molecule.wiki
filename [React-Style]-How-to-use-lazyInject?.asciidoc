@@ -3,6 +3,7 @@
 toc::[]
 
 == Syntax
+https://github.com/react-atomic/react-atomic-molecule/wiki/ReactStyle
 
 === Before
 ```js
