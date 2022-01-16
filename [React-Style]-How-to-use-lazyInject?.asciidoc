@@ -42,7 +42,7 @@ injects = lazyInject( injects, InjectStyles )
 
 ```js
 import React from 'rect'
-import { lazyInject, useLazyInject } from 'react-atomic-molecule'
+import { useLazyInject } from 'react-atomic-molecule'
 
 const IconX = props => {
     injects = useLazyInject(InjectStyles, injects);
