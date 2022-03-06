@@ -1,3 +1,10 @@
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
 :toc:
 :toc-placement!:
 toc::[]
@@ -35,8 +42,8 @@ const InjectStyles = {
 injects = lazyInject( InjectStyles, injects )
 ```
 
-=== After version 3.x lazyInject parameters order were changed.
-FROM `lazyInject( injects, InjectStyles )` TO `lazyInject( InjectStyles, injects )`
+WARNING: After version 3.x lazyInject parameters order were changed.
+ FROM `lazyInject( injects, InjectStyles )` TO `lazyInject( InjectStyles, injects )`
 
 == Sample
 
