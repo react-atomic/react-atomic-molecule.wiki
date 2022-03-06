@@ -1,4 +1,4 @@
-```
+```css
 @media (min-width: 48em) {
    .home-menu ul {
       float: right;
@@ -9,7 +9,7 @@
 https://github.com/react-atomic/react-atomic-molecule/blob/master/src/config/styles/rwd.js
 
 ## With React Style
-```
+```js
 import {min, reactStyle, SemanticUI} from 'react-atomic-molecule';
 import React from 'react';
 
@@ -24,7 +24,7 @@ const Styles = {
 };
 ```
 ## With laze inject
-```
+```js
 import {min, lazyInject, SemanticUI} from 'react-atomic-molecule';
 import React, {PureComponent} from 'react';
 
@@ -33,7 +33,7 @@ class App extends PureComponent
   constructor(props)
   {
      super(props);
-     injects = lazyInject( injects, InjectStyles );
+     injects = lazyInject( InjectStyles, injects );
   }
 
   render()
