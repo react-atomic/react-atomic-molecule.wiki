@@ -3,14 +3,15 @@
 toc::[]
 
 == Syntax
-=== Before
+
+* `Before`
 ```js
 import {reactStyle} from 'react-atomic-molecule';
 
 reactStyle({...css}, css-selector[option], css-id[option]);
 ```
 
-=== After
+* `After`
 ```js
 import {lazyInject} from 'react-atomic-molecule';
 
@@ -29,9 +30,9 @@ const InjectStyles = {
 };
 ```
 
-* Call with other lazy function
+* `Call with other lazy function`
 ```js
-injects = lazyInject( injects, InjectStyles )
+injects = lazyInject( InjectStyles, injects )
 ```
 
 
@@ -78,7 +79,7 @@ class SampleClassComponent extends PureComponent
    constructor(props) 
    {
       super(props)
-      injects = lazyInject( injects, InjectStyles )
+      injects = lazyInject( InjectStyles, injects )
    }
    
    render()
