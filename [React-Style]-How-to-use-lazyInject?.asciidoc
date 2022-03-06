@@ -35,6 +35,8 @@ const InjectStyles = {
 injects = lazyInject( InjectStyles, injects )
 ```
 
+=== After version 3.x lazyInject parameters order were changed.
+FROM `lazyInject( injects, InjectStyles )` TO `lazyInject( InjectStyles, injects )`
 
 == Sample
 
@@ -45,7 +47,7 @@ import React from 'rect'
 import { useLazyInject } from 'react-atomic-molecule'
 
 const SampleFunctionComponent = props => {
-    injects = useLazyInject(InjectStyles, injects);
+    injects = useLazyInject( InjectStyles, injects );
 
     return (
       <SemanticUI
