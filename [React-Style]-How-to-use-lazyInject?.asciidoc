@@ -3,9 +3,6 @@
 toc::[]
 
 == Syntax
-
-https://github.com/react-atomic/react-atomic-molecule/wiki/%5BReact-Style%5D--ReactStyle#react-style-parameters-basic-usage[React Style syntax^]
-
 === Before
 ```js
 import {reactStyle} from 'react-atomic-molecule';
