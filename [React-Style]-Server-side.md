@@ -14,5 +14,5 @@ console.log('<!--start-->'+tmp);
    * Code: https://github.com/pmvc-theme/hello_react/blob/master/server.js
 
 
-3. So for finial rendering, you could have two types of content (html & css style), then react will not complain client and server have different output anymore.
+3. So far, you could have two types of content (html & css style), then react will not complain client and server have different output anymore.
    * Code example: https://github.com/pmvc-plugin/view_react/blob/master/view_react.php#L100 
