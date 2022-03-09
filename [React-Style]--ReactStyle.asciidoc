@@ -53,4 +53,4 @@ injectStyle();
 ```
 
 === lazyInjext
-* https://github.com/react-atomic/react-atomic-molecule/wiki/%5BReact-Style%5D-How-to-use-lazyInject%3F[Lazy Inject]
+* https://github.com/react-atomic/react-atomic-molecule/wiki/%5BReact-Style%5D-LazyInject[Lazy Inject]
